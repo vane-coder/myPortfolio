@@ -1,0 +1,63 @@
+ .topBar{
+    max-width: 1080px;
+    margin: 0 auto;
+    padding:0 24px;
+ }
+ 
+ .navs{
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    align-items: center;
+ }
+ body{
+    background-color:#F2F6F3;
+ }
+ header{
+    position: sticky;
+    background-color: rgba(242, 246, 243, 0.9);
+    z-index: 10;
+    backdrop-filter: blur(10px);
+  border-bottom: 1px solid #D5E0D9;
+  top: 0;
+ }
+ .logo{
+    font-family: "Bricolage Grotesque" , sans-serif;
+    font-weight: 800;
+    font-size: 21px;
+    color: #14231C;
+    text-decoration: none;
+ }
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: #53655B;
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+}
+.nav-links a:hover { color: #14402F; }
+.menu-btn{
+    display: none;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #D5E0D9;
+  border-radius: 12px;
+  background: #fff;
+   flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.menu-btn span {
+     width: 18px; 
+    height: 2px;
+     background: #14231C; 
+    }
