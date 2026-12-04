@@ -1,63 +1,214 @@
- .topBar{
+ html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+ }
+
+ .topBar {
     max-width: 1080px;
     margin: 0 auto;
-    padding:0 24px;
+    padding: 0 24px;
  }
- 
- .navs{
+
+ .navs {
     display: flex;
     justify-content: space-between;
     height: 50px;
     align-items: center;
  }
- body{
-    background-color:#F2F6F3;
+
+ body {
+    font-family: "DM Sans", sans-serif;
+    color: #14231C;
+    line-height: 1.6;
+    font-size: 16px;
  }
- header{
+
+ h1,
+ h2,
+ h3 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    margin: 0;
+    line-height: 1.1;
+ }
+
+ h2 {
+    font-size: clamp(28px, 4vw, 38px);
+    margin-bottom: 20px;
+ }
+
+ h3 {
+    font-size: 20px;
+ }
+
+
+ header {
     position: sticky;
     background-color: rgba(242, 246, 243, 0.9);
     z-index: 10;
     backdrop-filter: blur(10px);
-  border-bottom: 1px solid #D5E0D9;
-  top: 0;
+    border-bottom: 2px solid #D5E0D9;
+    top: 0;
  }
- .logo{
-    font-family: "Bricolage Grotesque" , sans-serif;
+
+ .logo {
+    font-family: "Bricolage Grotesque", Arial, Helvetica, sans-serif;
     font-weight: 800;
     font-size: 21px;
     color: #14231C;
     text-decoration: none;
  }
 
-.nav-links {
-  display: flex;
-  gap: 28px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.nav-links a {
-  color: #53655B;
-  font-weight: 500;
-  font-size: 15px;
-  text-decoration: none;
-}
-.nav-links a:hover { color: #14402F; }
-.menu-btn{
+ .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+ }
+
+ .nav-links a {
+    color: #53655B;
+    font-weight: 500;
+    font-size: 15px;
+    text-decoration: none;
+ }
+
+ .nav-links a:hover {
+    color: darkgreen;
+ }
+
+ .menu-btn {
     display: none;
     width: 44px;
     height: 44px;
     border: 1px solid #D5E0D9;
-  border-radius: 12px;
-  background: #fff;
-   flex-direction: column;
-  gap: 5px;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
-.menu-btn span {
-     width: 18px; 
+    border-radius: 12px;
+    background: #fff;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+ }
+
+ .menu-btn span {
+    width: 18px;
     height: 2px;
-     background: #14231C; 
+    background: #14231C;
+ }
+
+ @media (max-width : 600px) {
+    .menu-btn {
+       display: flex;
+
     }
+
+    .nav-links {
+       display: none;
+       position: absolute;
+       top: 65px;
+       left: 0;
+       right: 0;
+       flex-direction: column;
+       gap: 2px;
+       background: #F2F6F3;
+       border-bottom: 1px solid #D5E0D9;
+
+    }
+
+    .menu-toggle:checked~.nav-links {
+       display: flex;
+    }
+
+    .menu-toggle:focus-visible+.menu-btn {
+       outline: 2px solid #E3A82B;
+       outline-offset: 3px;
+    }
+
+    .nav-links a {
+       display: block;
+       font-size: 18px;
+       padding: 16px 24px;
+    }
+
+ }
+
+ .menu-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+ }
+
+ #info {
+    font-size: 16px;
+    color: #53655B;
+ }
+
+ #heading {
+    display: flex;
+    padding: 10px 16px;
+    margin: 0 auto;
+ }
+
+ #button {
+    display: flex;
+    margin: 10px;
+    gap: 15px;
+    flex-wrap: wrap;
+
+ }
+
+ .ind-button {
+    border: 1px solid #53655B;
+    padding: 5px;
+    border-radius: 15px;
+    background-color: #F2F6F3;
+    font-size: 14px;
+    text-decoration: none;
+ }
+
+ #first {
+    background: #14402F;
+    color: #fff;
+ }
+
+ #second {
+    border: 2px solid #D5E0D9;
+    color: #14231C;
+ }
+
+ .code-card {
+    background: #0F1F18;
+    color: #CFE8DA;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 8px 8px 0 #E3A82B;
+    margin: 12px;
+    overflow-x: auto;
+ }
+
+ .code-card pre {
+    margin: 0;
+    font: 15px/1.8 ui-monospace, Menlo, Consolas, monospace;
+ }
+
+ .code-card .k {
+    color: #E3A82B;
+ }
+
+ .code-card .s {
+    color: #8FD6AE;
+ }
+
+ .dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+ }
+
+ .dots i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #3a5246;
+ }
