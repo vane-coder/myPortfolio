@@ -5,45 +5,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <header>
         <div class="topBar">
-            <a>
-                <avatar>lo</avatar>
-            </a>
-            <nav class="navs">
-                <a>About</a>
-                <a>Skills</a>
-                <a>Projects</a>
-                <a>Journey</a>
-                <a>Contact</a>
+
+            <nav class="navs" aria-label="Main">
+                <a href="#top" class="logo">Vanessa</a>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="menu-btn" aria-label="Open menu">
+                    <span><span></span></span>
+                </label>
+
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
             </nav>
         </div>
     </header>
     <div>
-        <h1 id="header">I build software that solves real problems</h1>
-        <img src="me.png" alt="A picture of me">
-        <p id="info">Vanessa Oware,computer Science student at KNUST.I make mobile,web and AI projects.</p>
-        <div>
-            <div>View my projects</div>
-            <div>Get in touch</div>
+        <div id="heading">
+            <h1 id="header1">I build software that solves real problems</h1>
+            <img src="me.png" alt="A picture of me">
+        </div>
+
+        <span id="info">Vanessa Oware,computer Science student at KNUST.I make mobile,web and AI projects.</span>
+        <div id="button">
+            <a class="ind-button" id="first" href="#projects">View my projects</a>
+            <a class="ind-button" id="second" href="#contacts">Get in touch</a>
         </div>
 
     </div>
 
-    <div>
-        <p>
-            const vanessa = {
-            role: "CS student",
-            school: "KNUST",
-            stack: ["Java", "Python",
-            "SQL", "TypeScript"],
-            building: "Forgio",
-            openTo: "internships",
-            };
-        </p>
+
+    <div class="code-card" aria-label="Quick profile">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <pre><span class="k">const</span> vanessa = {
+           school: <span class="s">"KNUST"</span>,
+          stack: <span class="s">"Java, Python, TS"</span>,
+         building: <span class="s">"Forgio"</span>,
+         openTo: <span class="s">"internships"</span>,
+          };</pre>
+         </div>
     </div>
     <h2>About me</h2>
     <p>
